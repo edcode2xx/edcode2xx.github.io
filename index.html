@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mark Eduarte - Cloud Solutions Strategist</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary-indigo': '#4f46e5', // Indigo-600
+                        'primary-dark': '#1e293b',   // Slate-800
+                    }
+                }
+            }
+        }
+
+        // Simple utility for smooth scrolling in a single-page app
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+    <style>
+        /* Optional custom styling for the focus rings */
+        button:focus {
+            outline: none;
+            box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-primary-dark font-sans">
+
+<!-- Navigation (Sticky Header) -->
+<nav class="sticky top-0 z-50 bg-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+            <div class="flex-shrink-0">
+                <a href="#hero" class="text-2xl font-bold text-primary-indigo hover:text-indigo-700 transition duration-150">edcode2xx</a>
+            </div>
+            <div class="hidden md:block">
+                <div class="ml-10 flex items-baseline space-x-4">
+                    <a href="#impact" onclick="scrollToSection('impact')" class="text-gray-600 hover:text-primary-indigo px-3 py-2 rounded-md text-sm font-medium transition duration-150">Impact</a>
+                    <a href="#skills" onclick="scrollToSection('skills')" class="text-gray-600 hover:text-primary-indigo px-3 py-2 rounded-md text-sm font-medium transition duration-150">Capabilities</a>
+                    <a href="#experience" onclick="scrollToSection('experience')" class="text-gray-600 hover:text-primary-indigo px-3 py-2 rounded-md text-sm font-medium transition duration-150">Roadmaps</a>
+                    <a href="#cta" onclick="scrollToSection('cta')" class="bg-primary-indigo text-white px-3 py-2 rounded-md text-sm font-medium shadow-md hover:bg-indigo-700 transition duration-150">Hire Me</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Main Content Container -->
+<main class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+
+    <!-- 1. HERO & Value Proposition -->
+    <section id="hero" class="text-center py-20 bg-white rounded-xl shadow-xl mb-12">
+        <h2 class="text-lg font-semibold text-primary-indigo uppercase tracking-wider">Cloud Strategy & Enterprise Modernization</h2>
+        <h1 class="mt-2 text-5xl sm:text-6xl font-extrabold tracking-tight text-primary-dark">
+            Solutions Strategist: From Legacy to Cloud-Scale
+
+
+        </h1>
+        <p class="mt-6 max-w-3xl mx-auto text-xl text-gray-600">
+            Hi, I'm Mark. I have 12+ years of IT experience. For the last five years, I have designed, build, and deployed highly scalable, resilient, and cost-optimized enterprise solutions across Azure and AWS. I define the roadmap and ensure flawless execution.
+        </p>
+        <div class="mt-8">
+            <a href="#cta" onclick="scrollToSection('cta')" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-full text-white bg-primary-indigo hover:bg-indigo-700 shadow-lg transition duration-300 transform hover:scale-105">
+                Start a Consultation
+            </a>
+        </div>
+    </section>
+
+    <!-- 2. KEY IMPACT (Quantifiable Wins) -->
+    <section id="impact" class="py-12">
+        <h2 class="text-3xl font-bold text-center text-primary-dark mb-10 border-b pb-4">Quantifiable Enterprise Impact</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+
+            <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-primary-indigo">
+                <p class="text-5xl font-extrabold text-green-600">36%</p>
+                <p class="mt-2 text-lg font-semibold text-gray-700">Reduction in Deployment Errors</p>
+                <p class="text-sm text-gray-500 mt-1">(Achieved through CI/CD automation & quality gates)</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-primary-indigo">
+                <p class="text-5xl font-extrabold text-green-600">40%*</p>
+                <p class="mt-2 text-lg font-semibold text-gray-700">Projected TCO Reduction</p>
+                <p class="text-sm text-gray-500 mt-1">(*Estimated savings via Cloud Optimization strategy)</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-primary-indigo">
+                <p class="text-5xl font-extrabold text-green-600">37%</p>
+                <p class="mt-2 text-lg font-semibold text-gray-700">Increase in Customer's Total Lifespan</p>
+                <p class="text-sm text-gray-500 mt-1">(Enabled new, highly-resilient distributed services)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. CORE CAPABILITIES (Skills Grouped) -->
+    <section id="skills" class="py-12 bg-gray-100 rounded-xl mt-12 shadow-inner">
+        <h2 class="text-3xl font-bold text-center text-primary-dark mb-10">Core Capabilities: Strategy, Code, & Delivery</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 px-6">
+
+            <!-- Pillar 1: Cloud & Architecture (REFINED) -->
+            <div class="bg-white p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-bold text-primary-indigo mb-3 flex items-center">
+                    <svg class="w-6 h-6 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    Cloud Architecture & Strategy
+                </h3>
+                <ul class="text-gray-700 space-y-1 text-sm list-disc pl-5">
+                    <li>Multi-Cloud Strategy & Governance (Azure, AWS, GCP)</li>
+                    <li>Resilient Architecture Design (Microservices, Distributed Systems, Appian)</li>
+                    <li>Legacy Modernization Roadmaps (Monolith to Cloud-Native Java)</li>
+                    <li>Financial Alignment: Total Cost of Ownership (TCO) Reduction</li>
+                </ul>
+            </div>
+
+            <!-- Pillar 2: Engineering & DevOps -->
+            <div class="bg-white p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-bold text-primary-indigo mb-3 flex items-center">
+                    <svg class="w-6 h-6 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M6 11V9M18 11V9"/></svg>
+                    Engineering & CI/CD Pipelines
+                </h3>
+                <ul class="text-gray-700 space-y-1 text-sm list-disc pl-5">
+                    <li>Java SE/EE, Spring, Python</li>
+                    <li>Docker, Kubernetes, Jenkins, SonarQube</li>
+                    <li>Oracle DB, SQL, NoSQL, Kafka, Snowflake</li>
+                    <li>CI/CD & Security Standards Implementation</li>
+                </ul>
+            </div>
+
+            <!-- Pillar 3: Delivery & Governance (REFINED) -->
+            <div class="bg-white p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-bold text-primary-indigo mb-3 flex items-center">
+                    <svg class="w-6 h-6 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    Technical Leadership & Governance
+                </h3>
+                <ul class="text-gray-700 space-y-1 text-sm list-disc pl-5">
+                    <li>Portfolio Governance & Investment Prioritization (Risk/Benefit)</li>
+                    <li>Process Engineering & Value Stream Mapping (Lean Six Sigma)</li>
+                    <li>Cross-Functional Team Leadership (Agile, Scrum, Kanban)</li>
+                    <li>Talent Strategy, Mentoring, and Technical Training Program Development</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4. KEY EXPERIENCE NARRATIVES -->
+    <section id="experience" class="py-12">
+        <h2 class="text-3xl font-bold text-center text-primary-dark mb-10 border-b pb-4">Key Modernization Roadmaps & Execution</h2>
+
+        <!-- Narrative 1: Resiliency & LTV (Company D) -->
+        <div class="bg-white p-8 rounded-xl shadow-lg mb-6 hover:shadow-xl transition duration-300 border-l-4 border-green-500">
+            <p class="text-sm font-semibold text-gray-500 mb-2">SOLUTIONS ARCHITECT (Dec 2024 - Mar 2025)</p>
+            <h3 class="text-2xl font-bold text-primary-dark mb-3">Architecting for Customer Value & Resilience</h3>
+            <ul class="space-y-3 text-gray-700 list-disc pl-5">
+                <li><strong><span class="text-indigo-700">Reference Architecture:</span></strong> Delivered the blueprint for a highly-resilient, distributed Microservices platform, leading directly to an increase in Customer Lifetime Value (LTV).</li>
+                <li><strong><span class="text-indigo-700">TCO & Process Optimization:</span></strong> Conducted TCO analysis and defined strategic recovery processes, projecting a 27% reduction in customer drop-offs** year-over-year.</li>
+                <li><strong><span class="text-indigo-700">Team Enablement:</span></strong> Developed and led technical training programs to elevate team readiness on distributed service best practices.</li>
+            </ul>
+        </div>
+
+        <!-- Narrative 2: Migration & Automation (Company C) -->
+        <div class="bg-white p-8 rounded-xl shadow-lg mb-6 hover:shadow-xl transition duration-300 border-l-4 border-green-500">
+            <p class="text-sm font-semibold text-gray-500 mb-2">ASSOCIATE MANAGER (Jul 2021 - Feb 2024)</p>
+            <h3 class="text-2xl font-bold text-primary-dark mb-3">Legacy System Migration & CI/CD Governance</h3>
+            <ul class="space-y-3 text-gray-700 list-disc pl-5">
+                <li><strong><span class="text-indigo-700">Modernization Leadership:</span></strong> Defined strategy and roadmap for five major enterprise programs, migrating monolithic legacy systems to modern Java EE/Spring Boot microservices on AWS/Azure.</li>
+                <li><strong><span class="text-indigo-700">Automation & Quality:</span></strong> Established a full CI/CD pipeline (Jenkins/SonarQube) across three teams, enforcing security and achieving 100% code coverage and an estimated 36% reduction in deployment errors.</li>
+                <li><strong><span class="text-indigo-700">Growth Driver:</span></strong> Drove business growth by rapidly developing technical solutions and prototypes, attracting new clients and leading technical design thinking sessions.</li>
+            </ul>
+        </div>
+
+        <div class="text-center mt-8">
+            <a href="marklleduarte_202510.pdf" target="_blank" class="text-primary-indigo font-semibold hover:text-indigo-700 transition duration-150">
+                View Full 12+ Year Career Timeline (PDF) &rarr;
+            </a>
+        </div>
+    </section>
+
+
+    <!-- 5. CALL TO ACTION (CTA) -->
+    <section id="cta" class="py-16 bg-primary-dark text-white rounded-xl shadow-2xl mt-12 text-center">
+        <h2 class="text-4xl font-extrabold mb-4">Ready to Transform Your Enterprise? Book Your Modernization Roadmap Session.</h2>
+        <p class="text-xl mb-8 text-indigo-200">
+            Let's discuss how to architect your next highly-scalable, cost-optimized solution.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+
+            <!-- Primary CTA: Book Appointment -->
+            <a href="https://calendar.app.google/4dREWND7kL8QghBb9" target="_blank" class="inline-flex items-center justify-center px-10 py-4 border border-transparent text-lg font-bold rounded-full text-primary-indigo bg-white hover:bg-gray-100 shadow-xl transition duration-300 transform hover:scale-105">
+                Book a Strategy Session &rarr;
+            </a>
+
+            <!-- Secondary CTA: Email Inquiry -->
+            <a href="mailto:mark.l.l.eduarte@gmail.com" class="inline-flex items-center justify-center px-10 py-4 border border-indigo-300 text-lg font-bold rounded-full text-indigo-300 hover:text-white hover:bg-indigo-700 transition duration-300">
+                Email an Inquiry
+            </a>
+        </div>
+        <p class="text-xs mt-6 text-indigo-400">since 2011</p>
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="text-center py-6 text-sm text-gray-500 border-t mt-12">
+    <p>&copy; 2025 Mark Eduarte. Solutions Architect. Bridging Strategy and Execution.</p>
+</footer>
+</body>
+</html>
